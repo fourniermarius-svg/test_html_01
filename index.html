@@ -1,23 +1,105 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-    <title>Mon portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marius Fournier | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Mon premier site GitHub Pages</h1>
 
-    <p1>Créé par Marius Fournier.</p1>
-    <h2>Marius Fournier</h2>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Marius Fournier</a>
 
-    <p2>Bienvenue sur mon portfolio.</p2>
+            <div class="navigation">
+                <a href="#accueil">Accueil</a>
+                <a href="#projets">Projets</a>
+                <a href="#apropos">À propos</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-    <h2>Mes projets</h2>
+    <main>
 
-    <ul>
-        <li>Réducteur Inventor</li>
-        <li>Jeu Godot</li>
-        <li>Motorisation</li>
-    </ul>
+        <section id="accueil" class="hero">
+            <p class="surtitre">PORTFOLIO</p>
+            <h1>Marius Fournier</h1>
+            <h2>Étudiant en ingénierie</h2>
+
+            <p>
+                Passionné par la conception mécanique,
+                la programmation et le développement
+                de solutions techniques.
+            </p>
+
+            <a href="#projets" class="bouton">
+                Découvrir mes projets
+            </a>
+        </section>
+
+        <section id="projets">
+            <h2>Mes projets</h2>
+
+            <div class="grille-projets">
+
+                <article class="carte">
+                    <span>CONCEPTION MÉCANIQUE</span>
+                    <h3>Réducteur mécanique</h3>
+                    <p>
+                        Conception et dimensionnement
+                        d'un réducteur à engrenages.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <span>PROGRAMMATION</span>
+                    <h3>Jeu vidéo Godot</h3>
+                    <p>
+                        Développement d'un jeu 2D
+                        utilisant un moteur physique.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <span>RÉSISTANCE DES MATÉRIAUX</span>
+                    <h3>Étude de structure</h3>
+                    <p>
+                        Dimensionnement et analyse
+                        de déformations mécaniques.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>
+                Je développe mes compétences en ingénierie
+                à travers des projets de conception,
+                de simulation et de programmation.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Retrouvez mes projets sur GitHub.</p>
+
+            <a href="https://github.com/fourniermarius-svg"
+               target="_blank"
+               rel="noopener noreferrer">
+                Mon GitHub
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Marius Fournier</p>
+    </footer>
+
 </body>
 </html>
