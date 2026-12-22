@@ -1,104 +1,457 @@
 <!DOCTYPE html>
 <html lang="fr">
+
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marius Fournier | Portfolio</title>
+
+    <title>[Prénom Nom] | Portfolio d'ingénierie</title>
+
+    <meta name="description"
+          content="Portfolio d'ingénierie : conception mécanique, programmation et projets techniques.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html" class="logo">Marius Fournier</a>
 
-            <div class="navigation">
+    <!-- ========================= -->
+    <!-- BARRE DE NAVIGATION       -->
+    <!-- ========================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#accueil" class="logo">
+                [Prénom Nom]
+            </a>
+
+            <div class="nav-links">
                 <a href="#accueil">Accueil</a>
-                <a href="#projets">Projets</a>
                 <a href="#apropos">À propos</a>
+                <a href="#parcours">Parcours</a>
+                <a href="#projets">Projets</a>
                 <a href="#contact">Contact</a>
             </div>
+
         </nav>
+
     </header>
+
 
     <main>
 
+        <!-- ========================= -->
+        <!-- ACCUEIL                   -->
+        <!-- ========================= -->
+
         <section id="accueil" class="hero">
-            <p class="surtitre">PORTFOLIO</p>
-            <h1>Marius Fournier</h1>
-            <h2>Étudiant en ingénierie</h2>
 
-            <p>
-                Passionné par la conception mécanique,
-                la programmation et le développement
-                de solutions techniques.
-            </p>
+            <div class="hero-content">
 
-            <a href="#projets" class="bouton">
-                Découvrir mes projets
-            </a>
-        </section>
+                <p class="subtitle">
+                    PORTFOLIO D'INGÉNIERIE
+                </p>
 
-        <section id="projets">
-            <h2>Mes projets</h2>
+                <h1>[Prénom Nom]</h1>
 
-            <div class="grille-projets">
+                <h2>
+                    [Intitulé de la formation]
+                </h2>
 
-                <article class="carte">
-                    <span>CONCEPTION MÉCANIQUE</span>
-                    <h3>Réducteur mécanique</h3>
-                    <p>
-                        Conception et dimensionnement
-                        d'un réducteur à engrenages.
-                    </p>
-                </article>
+                <p class="hero-description">
+                    [Présentation personnelle en quelques phrases.
+                    Décris tes domaines d'intérêt, tes motivations
+                    et ce que tu souhaites réaliser en ingénierie.]
+                </p>
 
-                <article class="carte">
-                    <span>PROGRAMMATION</span>
-                    <h3>Jeu vidéo Godot</h3>
-                    <p>
-                        Développement d'un jeu 2D
-                        utilisant un moteur physique.
-                    </p>
-                </article>
+                <div class="hero-buttons">
 
-                <article class="carte">
-                    <span>RÉSISTANCE DES MATÉRIAUX</span>
-                    <h3>Étude de structure</h3>
-                    <p>
-                        Dimensionnement et analyse
-                        de déformations mécaniques.
-                    </p>
-                </article>
+                    <a href="#projets" class="btn btn-primary">
+                        Découvrir mes projets
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Me contacter
+                    </a>
+
+                </div>
 
             </div>
+
         </section>
 
-        <section id="apropos">
-            <h2>À propos</h2>
-            <p>
-                Je développe mes compétences en ingénierie
-                à travers des projets de conception,
-                de simulation et de programmation.
-            </p>
+
+        <!-- ========================= -->
+        <!-- À PROPOS                  -->
+        <!-- ========================= -->
+
+        <section id="apropos" class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">À propos</h2>
+
+                <div class="about-grid">
+
+                    <div class="about-text">
+
+                        <h3>Présentation</h3>
+
+                        <p>
+                            [Présente ici ton parcours, tes intérêts
+                            et les domaines de l'ingénierie
+                            qui te passionnent.]
+                        </p>
+
+                        <p>
+                            [Tu peux également parler de tes
+                            objectifs professionnels et de
+                            ce que tu apprécies dans
+                            la conception de projets.]
+                        </p>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <h3>Compétences techniques</h3>
+
+                        <div class="skill-list">
+
+                            <span>Autodesk Inventor</span>
+                            <span>Conception mécanique</span>
+                            <span>Résistance des matériaux</span>
+                            <span>Python</span>
+                            <span>Godot</span>
+                            <span>Typst</span>
+                            <span>[Autre compétence]</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Retrouvez mes projets sur GitHub.</p>
 
-            <a href="https://github.com/fourniermarius-svg"
-               target="_blank"
-               rel="noopener noreferrer">
-                Mon GitHub
-            </a>
+        <!-- ========================= -->
+        <!-- FORMATION ET PARCOURS     -->
+        <!-- ========================= -->
+
+        <section id="parcours" class="section section-alt">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Formation et parcours
+                </h2>
+
+                <div class="timeline">
+
+                    <!-- Formation actuelle -->
+
+                    <article class="timeline-item">
+
+                        <div class="timeline-date">
+                            [Année début] - [Année fin]
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3>[Intitulé de la formation]</h3>
+
+                            <h4>[Nom de l'établissement]</h4>
+
+                            <p>
+                                [Description de la formation,
+                                spécialisations et compétences acquises.]
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Formation précédente -->
+
+                    <article class="timeline-item">
+
+                        <div class="timeline-date">
+                            [Année début] - [Année fin]
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3>[Formation précédente]</h3>
+
+                            <h4>[Nom de l'établissement]</h4>
+
+                            <p>
+                                [Description de la formation
+                                ou des compétences développées.]
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Expérience professionnelle facultative -->
+
+                    <article class="timeline-item">
+
+                        <div class="timeline-date">
+                            [Période]
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3>[Poste ou expérience professionnelle]</h3>
+
+                            <h4>[Entreprise ou organisation]</h4>
+
+                            <p>
+                                [Description des responsabilités,
+                                tâches réalisées et compétences acquises.]
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PROJETS                   -->
+        <!-- ========================= -->
+
+        <section id="projets" class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">Mes projets</h2>
+
+                <p class="section-description">
+                    Une sélection de projets réalisés dans
+                    les domaines de la conception mécanique,
+                    de la simulation et de la programmation.
+                </p>
+
+                <div class="projects-grid">
+
+
+                    <!-- PROJET 1 : RÉDUCTEUR -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <span>Image du réducteur</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-category">
+                                CONCEPTION MÉCANIQUE
+                            </p>
+
+                            <h3>Réducteur mécanique</h3>
+
+                            <p>
+                                Conception et dimensionnement
+                                d'un réducteur à engrenages,
+                                comprenant l'étude des arbres,
+                                des roulements et du boîtier.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Inventor</span>
+                                <span>RDM</span>
+                                <span>Éléments de machines</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJET 2 : STRUCTURE -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <span>Image de la structure</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-category">
+                                SIMULATION MÉCANIQUE
+                            </p>
+
+                            <h3>Étude d'une structure</h3>
+
+                            <p>
+                                Analyse des déformations
+                                d'une structure mécanique
+                                et optimisation de sa rigidité
+                                à l'aide de simulations.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Inventor</span>
+                                <span>Simulation</span>
+                                <span>RDM</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJET 3 : GODOT -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <span>Image du jeu Godot</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-category">
+                                PROGRAMMATION
+                            </p>
+
+                            <h3>Développement d'un jeu 2D</h3>
+
+                            <p>
+                                Développement d'un jeu vidéo
+                                utilisant la physique 2D,
+                                la gestion des collisions
+                                et différentes mécaniques
+                                de gameplay.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Godot</span>
+                                <span>GDScript</span>
+                                <span>Physique 2D</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJET 4 : INSTRUMENTATION -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <span>Image du laboratoire</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-category">
+                                INSTRUMENTATION
+                            </p>
+
+                            <h3>Acquisition et traitement de données</h3>
+
+                            <p>
+                                Réalisation de mesures expérimentales
+                                et traitement de signaux
+                                à l'aide de Python.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>NumPy</span>
+                                <span>SciPy</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- CONTACT                   -->
+        <!-- ========================= -->
+
+        <section id="contact" class="section section-alt">
+
+            <div class="container contact-content">
+
+                <h2 class="section-title">Contact</h2>
+
+                <p>
+                    [Court texte invitant les visiteurs
+                    à prendre contact avec toi.]
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="https://github.com/fourniermarius-svg"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        GitHub
+                    </a>
+
+                    <!--
+                    À activer lorsque ton CV sera prêt :
+
+                    <a href="documents/cv.pdf"
+                       class="btn btn-secondary">
+                        Consulter mon CV
+                    </a>
+                    -->
+
+                </div>
+
+            </div>
+
+>>>>>>> c1342ca (Mise a jour du portfolio HTML et CSS)
         </section>
 
     </main>
 
+<<<<<<< HEAD
     <footer>
         <p>© 2026 Marius Fournier</p>
+=======
+
+    <!-- ========================= -->
+    <!-- PIED DE PAGE              -->
+    <!-- ========================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 [Prénom Nom] | Portfolio d'ingénierie
+        </p>
+
+>>>>>>> c1342ca (Mise a jour du portfolio HTML et CSS)
     </footer>
 
 </body>
