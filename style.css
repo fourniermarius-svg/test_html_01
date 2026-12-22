@@ -347,6 +347,29 @@ a {
     border-radius: 5px;
 }
 
+.project-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.project-image {
+    position: relative;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.project-content {
+    position: relative;
+    padding: 25px;
+}
 
 /* ================================= */
 /* CONTACT                           */
@@ -423,5 +446,21 @@ a {
     .project-image {
         height: 200px;
     }
+
+    .project-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.project-card:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.project-card:hover h3 {
+    color: var(--accent);
+}
 
 }
